@@ -1,0 +1,26 @@
+@use './variables' as *;
+
+:root {
+  font-family: $font-primary;
+  background-color: $color-negro;
+  color: $color-blanco;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: inherit;
+}

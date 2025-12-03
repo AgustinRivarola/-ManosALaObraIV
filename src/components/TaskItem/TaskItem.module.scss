@@ -1,0 +1,41 @@
+@use '../../styles/variables' as *;
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: $color-negro-50;
+  padding: $base * 2; // 16px
+  margin-bottom: $base;
+  border: 1px solid $color-blanco-20;
+  border-radius: 4px;
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  gap: $base;
+  font-size: 24px;
+}
+
+.checkbox {
+  width: 24px;
+  height: 24px;
+  accent-color: $color-blanco;
+  cursor: pointer;
+}
+
+.textCompleted {
+  text-decoration: line-through;
+  color: $color-blanco-50;
+}
+
+.deleteBtn {
+  font-size: 24px;
+  padding: $base;
+  border-radius: 4px;
+
+  &:hover {
+    background-color: rgba(255, 0, 0, 0.2); // Efecto rojo al borrar
+  }
+}

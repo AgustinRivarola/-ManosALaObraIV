@@ -1,0 +1,8 @@
+@use '../../styles/variables' as *;
+
+.header {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: $base * 3; // 24px
+  font-weight: 400;
+}

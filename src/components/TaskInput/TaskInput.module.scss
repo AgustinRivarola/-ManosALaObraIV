@@ -1,0 +1,35 @@
+@use '../../styles/variables' as *;
+
+.container {
+  display: flex;
+  background-color: $color-negro-50; // Fondo semitransparente
+  padding: $base; // 8px
+  border-radius: 4px;
+  border: 1px solid $color-blanco-20;
+  margin-bottom: $base * 3;
+}
+
+.input {
+  flex-grow: 1;
+  background: transparent;
+  border: none;
+  color: $color-blanco;
+  font-size: 24px;
+  outline: none;
+  font-family: $font-primary;
+
+  &::placeholder {
+    color: $color-blanco-50;
+  }
+}
+
+.addBtn {
+  font-size: 24px;
+  padding: 0 $base * 2;
+  background-color: $color-blanco-20;
+  border-radius: 4px;
+
+  &:hover {
+    background-color: $color-blanco-50;
+  }
+}
